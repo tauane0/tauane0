@@ -762,7 +762,7 @@
             font-weight="900"
             fill="#ffffff"
         >
-            9
+            8
         </text>
 
         <text
@@ -789,7 +789,7 @@
             font-weight="900"
             fill="#ffffff"
         >
-            25
+            23
         </text>
 
         <text
@@ -890,46 +890,46 @@
             <rect
                 x="40.00"
                 y="544"
-                width="405.06"
+                width="422.74"
                 height="8"
                 rx="4"
                 fill="#f1e05a"
             />
             
             <rect
-                x="445.06"
+                x="462.74"
                 y="544"
-                width="132.53"
+                width="139.87"
                 height="8"
                 rx="4"
                 fill="#663399"
             />
             
             <rect
-                x="577.59"
+                x="602.61"
                 y="544"
-                width="92.37"
+                width="99.60"
                 height="8"
                 rx="4"
                 fill="#b07219"
             />
             
             <rect
-                x="669.96"
+                x="702.21"
                 y="544"
-                width="55.86"
-                height="8"
-                rx="4"
-                fill="#e34c26"
-            />
-            
-            <rect
-                x="725.82"
-                y="544"
-                width="34.18"
+                width="36.86"
                 height="8"
                 rx="4"
                 fill="#3572A5"
+            />
+            
+            <rect
+                x="739.07"
+                y="544"
+                width="20.93"
+                height="8"
+                rx="4"
+                fill="#e34c26"
             />
             
             <circle
@@ -957,7 +957,7 @@
                 font-size="9.5"
                 fill="rgba(180,180,210,0.6)"
             >
-                56%
+                59%
             </text>
             
             <circle
@@ -985,7 +985,7 @@
                 font-size="9.5"
                 fill="rgba(180,180,210,0.6)"
             >
-                18%
+                19%
             </text>
             
             <circle
@@ -1013,14 +1013,14 @@
                 font-size="9.5"
                 fill="rgba(180,180,210,0.6)"
             >
-                13%
+                14%
             </text>
             
             <circle
                 cx="477"
                 cy="572"
                 r="4.5"
-                fill="#e34c26"
+                fill="#3572A5"
             />
 
             <text
@@ -1031,7 +1031,7 @@
                 font-weight="700"
                 fill="rgba(240,240,255,0.95)"
             >
-                HTML
+                Python
             </text>
 
             <text
@@ -1041,14 +1041,14 @@
                 font-size="9.5"
                 fill="rgba(180,180,210,0.6)"
             >
-                8%
+                5%
             </text>
             
             <circle
                 cx="621"
                 cy="572"
                 r="4.5"
-                fill="#3572A5"
+                fill="#e34c26"
             />
 
             <text
@@ -1059,7 +1059,7 @@
                 font-weight="700"
                 fill="rgba(240,240,255,0.95)"
             >
-                Python
+                HTML
             </text>
 
             <text
@@ -1069,7 +1069,7 @@
                 font-size="9.5"
                 fill="rgba(180,180,210,0.6)"
             >
-                5%
+                3%
             </text>
             
 
@@ -1109,7 +1109,7 @@
     fill="rgba(232,200,255,.65)"
     font-weight="700"
 >
-    34 contributions
+    31 contributions
 </text>
 
 
@@ -6565,11 +6565,11 @@
                     width="10"
                     height="10"
                     rx="2.5"
-                    fill="#40c463"
+                    fill="#151525"
                 >
                     <title>
                         2026-11-28:
-                        3
+                        0
                         contributions
                     </title>
                 </rect>
@@ -6584,6 +6584,21 @@
                 >
                     <title>
                         2026-11-29:
+                        0
+                        contributions
+                    </title>
+                </rect>
+                
+                <rect
+                    x="679"
+                    y="768"
+                    width="10"
+                    height="10"
+                    rx="2.5"
+                    fill="#151525"
+                >
+                    <title>
+                        2026-11-30:
                         0
                         contributions
                     </title>
